@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Mi Página Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Joseph Brayan Ayme Mamani</h1>
+    <p>Estudiante de Ingeniería de Sistemas - Programación Web</p>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">Inicio</a>
+    <a href="biografia.html">Biografía</a>
+    <a href="estudios.html">Estudios</a>
+    <a href="descargas.html">Descargas</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <div class="contenedor">
+    <main>
+      <h2>Información principal</h2>
+
+      <div class="contenedor-central">
+        <h3>Bienvenido a mi página web</h3>
+        <p>Hola, soy Joseph Brayan Ayme Mamani, estudiante del curso de Programación Web en la Universidad Tecnológica
+          de
+          los Andes. Esta página ha sido creada como parte de mi tarea del curso, donde aplico los conocimientos
+          adquiridos en HTML5, CSS3 y más.</p>
+      </div>
+
+      <div class="contenedor-central">
+        <h3>¿Qué encontrarás aquí?</h3>
+        <ul>
+          <li><a href="biografia.html">Biografía personal</a> - Conóceme mejor</li>
+          <li><a href="estudios.html">Mis estudios</a> - Trayectoria académica</li>
+          <li><a href="descargas.html">Descargas</a> - Recursos y materiales</li>
+          <li><a href="contacto.html">Contacto</a> - Escríbeme</li>
+        </ul>
+      </div>
+
+      <div class="contenedor-central">
+        <h3>Datos institucionales</h3>
+        <p>Universidad Tecnológica de los Andes</p>
+        <p>Escuela Profesional de Ingeniería de Sistemas</p>
+        <p>Curso: Programación Web - 2026</p>
+      </div>
+
+      <div class="contenedor-central">
+        <h3>Recursos externos</h3>
+        <ul>
+          <li><a href="https://developer.mozilla.org/es/" target="_blank">MDN Web Docs (referencia HTML/CSS)</a></li>
+          <li><a href="https://www.w3schools.com/" target="_blank">W3Schools - Tutoriales web</a></li>
+          <li><a href="https://github.com/" target="_blank">GitHub - Repositorio del proyecto</a></li>
+          <li><a href="https://validator.w3.org/" target="_blank">Validador de HTML W3C</a></li>
+        </ul>
+      </div>
+    </main>
+
+    <aside>
+      <div class="barra-lateral">
+        <h3>Información adicional</h3>
+        <h3>Buscar contenido</h3>
+        <input type="text" id="searchInput" placeholder="Escribe aquí..." oninput="buscar()">
+        <button onclick="buscar()">Buscar</button>
+        <div id="search-results"></div>
+      </div>
+
+      <div class="barra-lateral">
+        <h3>Páginas del sitio</h3>
+        <a href="biografia.html">Biografía</a>
+        <a href="estudios.html">Estudios</a>
+        <a href="descargas.html">Descargas</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+
+      <div class="barra-lateral">
+        <h3>Recursos externos</h3>
+        <a href="https://github.com/" target="_blank">GitHub</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    Universidad Tecnológica de los Andes<br>
+    Escuela Profesional de Ingeniería de Sistemas<br>
+    &copy; 2026 - Programación Web
+    <p>&copy; 2026 Joseph Brayan.</p>
+    <p>Correo: ccus.josephbrayan@gmail.com</p>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudios - Mi Página Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Joseph Brayan Ayme Mamani</h1>
+    <p>Estudiante de Ingeniería de Sistemas - Programación Web</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="biografia.html">Biografía</a>
+    <a href="estudios.html" class="active">Estudios</a>
+    <a href="descargas.html">Descargas</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <div class="contenedor">
+    <main>
+      <h2>Mis Estudios</h2>
+
+      <div class="contenedor-central">
+        <h3>Educación universitaria</h3>
+        <ul>
+          <li><strong>Universidad:</strong> Universidad Tecnológica de los Andes</li>
+          <li><strong>Carrera:</strong> Ingeniería de Sistemas e Informática</li>
+          <li><strong>Ciclo actual:</strong> VI ciclo</li>
+          <li><strong>Año de ingreso:</strong> 2023</li>
+        </ul>
+      </div>
+      <div>
+        <div class="contenedor-central">
+          <h3>Educación secundaria</h3>
+          <p>
+            Realicé mi educación primaria en la escuela <b><em>Sagrado Corazón de Jesús</em></b> en Paruro, y mi
+            Secundaria lo curce en dos cologios el primero fue <b><em>Hermanos Ayar</em></b> y el segundo apartir del
+            tercer grado
+            <b><em>Colegio de Alto Rendimiento Cusco</em></b>.
+            Actualmente estoy cursando el sexto ciclo de la carrera de Ingeniería de Sistemas e Informática en la
+            <b><em>Universidad Tecnológica de los Andes</em></b>.
+          </p>
+        </div>
+        <div>
+          <div class="contenedor-central">
+            <h3>Cronología educativa</h3>
+            <table border="1">
+              <tr>
+                <th>Año</th>
+                <th>Institución</th>
+                <th>Nivel</th>
+              </tr>
+              <tr>
+                <td>2010 - 2015</td>
+                <td>Colegio Sagrado Corazón de Jesús</td>
+                <td>Primaria</td>
+              </tr>
+              <tr>
+                <td>2016 - 2018</td>
+                <td>Colegio Hermanos Ayar</td>
+                <td>Secundaria</td>
+              </tr>
+              <tr>
+                <td>2019 - 2021</td>
+                <td>Colegio de Alto Rendimiento Cusco</td>
+                <td>Secundaria</td>
+              </tr>
+              <tr>
+                <td>2023 - Presente</td>
+                <td>Universidad Tecnológica de los Andes</td>
+                <td>Universidad</td>
+              </tr>
+            </table>
+          </div>
+    </main>
+    <aside>
+      <div class="barra-lateral">
+        <h3>Información adicional</h3>
+        <h3>Buscar contenido</h3>
+        <input type="text" id="searchInput" placeholder="Escribe aquí..." oninput="buscar()">
+        <button onclick="buscar()">Buscar</button>
+        <div id="search-results"></div>
+      </div>
+      <div class="barra-lateral">
+        <h3>Navegación</h3>
+        <a href="index.html"> Inicio</a>
+        <a href="biografia.html"> Biografía</a>
+        <a href="materiales.html"> Materiales</a>
+      </div>
+    </aside>
+  </div>
+  <footer>
+    Universidad Tecnológica de los Andes<br>
+    Escuela Profesional de Ingeniería de Sistemas<br>
+    &copy; 2026 - Programación Web
+    <p>&copy; 2026 Joseph Brayan.</p>
+    <p>Correo: ccus.josephbrayan@gmail.com</p>
+
+  </footer>
+</body>
+
+</html>
